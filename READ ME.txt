@@ -1,0 +1,36 @@
+# 📝 Note Manager (Python)
+
+A simple console-based note management system developed using Python.  
+This application allows users to create, manage, search, and persist notes efficiently.
+
+---
+
+## 🚀 Features
+
+- ➕ Add new notes  
+- 📋 List all notes  
+- ❌ Delete notes  
+- 🔍 Search notes by keyword  
+- ✏️ Edit existing notes  
+- 🗂 Categorize notes (school, work, personal)  
+- 🕒 Automatic timestamp for each note  
+- 💾 Save notes to a file (data persistence)
+
+---
+
+## 🛠 Technologies Used
+
+- Python 3
+- File Handling
+- Lists & Dictionaries
+- Basic CLI (Command Line Interface)
+
+---
+
+## ▶️ How to Run
+
+1. Make sure Python is installed  
+2. Clone the repository:
+
+```bash
+git clone https://github.com/yourusername/note-manager-python.git
